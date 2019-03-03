@@ -21,4 +21,4 @@ The number displayed on the top-left corner of the cell indicates the distance (
 * Left click the start point and move the cursor to move it.
 * Left click the end point and move the cursor to move it (end point can't be a wall).
 * Right click a cell to toggle its state (wall/open).
-* Press space bar to toggle wave propagation display (how the wave propagates from the end point to explore each cell in the grid)
+* Press space bar to toggle wave propagation display (displays how the wave propagates from the end point to explore each cell in the grid)
